@@ -92,7 +92,7 @@ Issues I caught and fixed while testing:
 
 ## My role
 
-This was **AI-assisted development**. I defined the idea, the credit policy, the decision paths, the test cases, and the QA. AI helped me with the technical configuration in Make.
+This was **AI-assisted development**. I defined the goal, the decision paths, the test cases, and the QA. AI helped me draft the credit policy and with the technical configuration in Make.
 
 ---
 
